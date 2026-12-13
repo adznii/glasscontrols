@@ -1,4 +1,4 @@
-Glass Controls
+# Glass Controls:
 
 Keyboard remapper for Roblox with a glass-style interface. It remaps your keys only while the game window is in the foreground; outside the game, your keyboard works normally:
 
