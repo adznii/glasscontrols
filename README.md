@@ -6,7 +6,9 @@ teclado funciona normal.
 
 ## Qué hace
 
-- 12 acciones remapeables: movimiento, acciones y cámara.
+- 12 acciones remapeables: movimiento, acciones y cámara.<img width="1152" height="864" alt="a" src="https://github.com/user-attachments/assets/a00b7d33-82fd-456e-b5b4-afaac6824bcc" />
+<img width="1152" height="864" alt="a" src="https://github.com/user-attachments/assets/3860b07f-02ed-4561-9287-fea1370e4b00" />
+
 - Hasta 12 perfiles independientes, con nombre, duplicado y borrado.
 - 12 idiomas (ES, EN, PT, FR, DE, IT, RU, JA, KO, ZH, TR, AR). Se elige en el
   primer arranque y se cambia desde el chip del encabezado.
