@@ -6,9 +6,9 @@ teclado funciona normal.
 
 ## Qué hace
 
-- 12 acciones remapeables: movimiento, acciones y cámara.<img width="1152" height="864" alt="a" src="https://github.com/user-attachments/assets/a00b7d33-82fd-456e-b5b4-afaac6824bcc" />
-<img width="1152" height="864" alt="Gemini_Generated_Image_k8okcwk8okcwk8ok" src="https://github.com/user-attachments/assets/6f11b44a-bdeb-4334-b075-19c6ec5fc428" />
-<img width="1152" height="864" alt="Gemini_Generated_Image_co4e3wco4e3wco4e" src="https://github.com/user-attachments/assets/bd84cb64-4fce-46e1-93b6-0e6e006e611b" />
+- 12 acciones remapeables: movimiento, acciones y cámara.
+<img width="1152" height="864" alt="Gemini_Generated_Image_v7vydav7vydav7vy" src="https://github.com/user-attachments/assets/91bc9bc9-750e-4e4b-9681-7ea7e96cb01b" />
+
 
 
 
