@@ -8,7 +8,8 @@ teclado funciona normal.
 
 - 12 acciones remapeables: movimiento, acciones y cámara.<img width="1152" height="864" alt="a" src="https://github.com/user-attachments/assets/a00b7d33-82fd-456e-b5b4-afaac6824bcc" />
 <img width="1152" height="864" alt="Gemini_Generated_Image_k8okcwk8okcwk8ok" src="https://github.com/user-attachments/assets/6f11b44a-bdeb-4334-b075-19c6ec5fc428" />
-<img width="1152" height="864" alt="Gemini_Generated_Image_k8okcwk8okcwk8ok" src="https://github.com/user-attachments/assets/ec5dcab9-63d7-4ebd-b01c-d0df3a120f6d" />
+<img width="1152" height="864" alt="Gemini_Generated_Image_co4e3wco4e3wco4e" src="https://github.com/user-attachments/assets/bd84cb64-4fce-46e1-93b6-0e6e006e611b" />
+
 
 
 - Hasta 12 perfiles independientes, con nombre, duplicado y borrado.
